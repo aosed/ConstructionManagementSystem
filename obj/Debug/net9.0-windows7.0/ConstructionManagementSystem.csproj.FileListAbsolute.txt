@@ -1,5 +1,0 @@
-C:\ConstructionManagementSystem\ConstructionManagementSystem\obj\Debug\net9.0-windows7.0\ConstructionManagementSystem.csproj.AssemblyReference.cache
-C:\ConstructionManagementSystem\ConstructionManagementSystem\obj\Debug\net9.0-windows7.0\ConstructionManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
-C:\ConstructionManagementSystem\ConstructionManagementSystem\obj\Debug\net9.0-windows7.0\ConstructionManagementSystem.AssemblyInfoInputs.cache
-C:\ConstructionManagementSystem\ConstructionManagementSystem\obj\Debug\net9.0-windows7.0\ConstructionManagementSystem.AssemblyInfo.cs
-C:\ConstructionManagementSystem\ConstructionManagementSystem\obj\Debug\net9.0-windows7.0\ConstructionManagementSystem.csproj.CoreCompileInputs.cache
