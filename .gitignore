@@ -416,3 +416,10 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Local databases (EF Core / SQLite)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
